@@ -1,0 +1,157 @@
+
+.graph-page {
+  padding: 34px 40px;
+  min-height: calc(100vh - 75px);
+  color: #f1f2f8;
+}
+
+.graph-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.graph-eyebrow {
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-bottom: 10px;
+}
+
+.graph-header h1 {
+  font-size: 29px;
+  margin: 0 0 8px;
+}
+
+.graph-header p {
+  color: #9299aa;
+  font-size: 14px;
+  margin: 0;
+}
+
+.graph-stats {
+  display: flex;
+  gap: 25px;
+}
+
+.graph-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.graph-stats strong {
+  font-size: 22px;
+  color: #c4b5fd;
+}
+
+.graph-stats span {
+  color: #9299aa;
+  font-size: 12px;
+}
+
+.graph-legend {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.graph-legend span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #a5aabc;
+  font-size: 12px;
+}
+
+.graph-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.legend-purple {
+  background: #8b5cf6;
+}
+
+.legend-blue {
+  background: #64748b;
+}
+
+.legend-green {
+  background: #34d399;
+}
+
+.graph-canvas {
+  height: 590px;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #292f40;
+  border-radius: 15px;
+  background: #10131b;
+}
+
+.graph-canvas .react-flow__node {
+  padding: 13px 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 145px;
+  text-align: center;
+}
+
+.graph-canvas .react-flow__edge-path {
+  stroke: #8b5cf6;
+  stroke-width: 2;
+}
+
+.graph-canvas .react-flow__controls {
+  background: #202638;
+  border: 1px solid #343b50;
+}
+
+.graph-canvas .react-flow__controls-button {
+  background: #202638;
+  border-bottom: 1px solid #343b50;
+  fill: #e5e7eb;
+}
+
+.graph-canvas .react-flow__minimap {
+  background: #171b26;
+}
+
+@media (max-width: 700px) {
+  .graph-page {
+    padding: 24px 18px;
+  }
+
+  .graph-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .graph-canvas {
+    height: 480px;
+  }
+}
+.graph-selection-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  background: #171b26;
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: 10px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.graph-selection-toolbar strong {
+  color: #a78bfa;
+}

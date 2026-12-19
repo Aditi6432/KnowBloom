@@ -1,0 +1,126 @@
+
+.delete-action-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.delete-trigger-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  color: #f87171;
+  border-radius: 8px;
+  padding: 8px;
+  transition: 0.2s ease;
+}
+
+.delete-trigger-btn:hover {
+  background: rgba(239, 68, 68, 0.13);
+  color: #ef4444;
+}
+
+.delete-confirm-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 245px;
+  padding: 16px;
+  background: #202638;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+  z-index: 100;
+  animation: deletePopupIn 0.2s ease-out;
+}
+
+.delete-confirm-icon {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(239, 68, 68, 0.13);
+  color: #f87171;
+  border-radius: 9px;
+  margin-bottom: 10px;
+}
+
+.delete-confirm-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.delete-confirm-text strong {
+  color: #f1f1f7;
+  font-size: 13px;
+}
+
+.delete-confirm-text span {
+  color: #9299aa;
+  font-size: 11px;
+}
+
+.delete-confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.delete-cancel-btn,
+.delete-confirm-btn {
+  border: none;
+  border-radius: 7px;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.delete-cancel-btn {
+  background: #30384b;
+  color: #d1d5e0;
+}
+
+.delete-cancel-btn:hover {
+  background: #3b455c;
+}
+
+.delete-confirm-btn {
+  background: #dc4545;
+  color: white;
+}
+
+.delete-confirm-btn:hover {
+  background: #ef4444;
+}
+
+@keyframes deletePopupIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.delete-animating {
+  animation: deleteItemOut 0.3s ease forwards;
+  pointer-events: none;
+}
+
+@keyframes deleteItemOut {
+  to {
+    opacity: 0;
+    transform: translateX(18px) scale(0.97);
+  }
+}
