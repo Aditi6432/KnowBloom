@@ -85,22 +85,22 @@ npm run build
 ## 📸 Screenshots
 
 ### Dashboard
-![KnowBloom Dashboard](screenshots/Capture.JPG)
+![KnowBloom Dashboard](Capture.JPG)
 
 ### My Notes
-![KnowBloom Notes](screenshots/my%20notes.JPG)
+![KnowBloom Notes](my%20notes.JPG)
 
 ### Documents
-![KnowBloom Documents](screenshots/docs.JPG)
+![KnowBloom Documents](docs.JPG)
 
 ### Search
-![KnowBloom Search](screenshots/search.JPG)
+![KnowBloom Search](search.JPG)
 
 ### AI Assistant
-![KnowBloom AI Assistant](screenshots/ai%20ass.JPG)
+![KnowBloom AI Assistant](ai%20ass.JPG)
 
 ### Knowledge Graph
-![KnowBloom Knowledge Graph](screenshots/graph.JPG)
+![KnowBloom Knowledge Graph](graph.JPG)
 
 ## 🌐 Deployment
 
