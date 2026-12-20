@@ -1,32 +1,105 @@
-# React + TypeScript + Vite
+# 🌱 KnowBloom
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### Save what matters. Grow what you know.
 
-Currently, two official plugins are available:
+KnowBloom is a modern knowledge-management web application designed to help users organize notes, manage documents, search information, and explore connections between ideas in one workspace.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 **Live Demo:** https://knowbloom-gamma.vercel.app/
 
-## React Compiler
+🔗 **GitHub Repository:** https://github.com/Aditi6432/KnowBloom
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- **User Authentication** – Secure sign-up and login using Supabase.
+- **Notes Management** – Create, edit, organize, and delete notes.
+- **Document Management** – Upload, preview, search, and delete documents.
+- **Search** – Find notes and documents using keywords.
+- **AI Assistant** – AI-powered assistance within the workspace.
+- **Knowledge Graph** – Visualize connections between knowledge and ideas.
+- **Settings** – Manage profile information and appearance preferences.
+- **Responsive Design** – Interface designed for desktop and mobile devices.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Frontend UI |
+| TypeScript | Type safety |
+| Vite | Development and build tool |
+| Supabase | Authentication, database and storage |
+| Tiptap | Rich text editing |
+| React Flow | Knowledge graph visualization |
+| Lucide React | Icons |
+| CSS | Styling |
+| Vercel | Deployment |
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Aditi6432/KnowBloom.git
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2. Navigate to the project
+
+```bash
+cd KnowBloom
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file in the project root:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Replace the placeholders with your own Supabase project values.
+
+Never commit actual API keys or secrets to GitHub.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+### 6. Build for production
+
+```bash
+npm run build
+```
+
+## 📸 Screenshots
+
+Screenshots of the application will be added here.
+
+## 🌐 Deployment
+
+KnowBloom is deployed using Vercel.
+
+**Live Application:** https://knowbloom-gamma.vercel.app/
+
+## 👩‍💻 Author
+
+**Aditi Patil**
+
+Computer Engineering Student
+
+GitHub: [@Aditi6432](https://github.com/Aditi6432)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
+
+**KnowBloom – Save what matters. Grow what you know.**
