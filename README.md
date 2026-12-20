@@ -82,7 +82,25 @@ npm run build
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
+## 📸 Screenshots
+
+### Dashboard
+![KnowBloom Dashboard](screenshots/Capture.JPG)
+
+### My Notes
+![KnowBloom Notes](screenshots/my%20notes.JPG)
+
+### Documents
+![KnowBloom Documents](screenshots/docs.JPG)
+
+### Search
+![KnowBloom Search](screenshots/search.JPG)
+
+### AI Assistant
+![KnowBloom AI Assistant](screenshots/ai%20ass.JPG)
+
+### Knowledge Graph
+![KnowBloom Knowledge Graph](screenshots/graph.JPG)
 
 ## 🌐 Deployment
 
